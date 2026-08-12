@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*api_key*
+*secret*
+
+# Runtime logs / cache
+*.log
+*.pkl
+*.pickle
+cache/
+向量缓存/
+deepseek_raw_cache.jsonl
+
+# Large model artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+qwen_job_lora_adapter/
+checkpoint-*/
+附件5-19_Qwen2.5_LoRA适配器/
+
+# Raw annual-report PDFs (large; source separately)
+*.pdf
+raw_management_pdfs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.cache/
+lora_job_experiment/
+5.2_绘图结果/
+*.zip

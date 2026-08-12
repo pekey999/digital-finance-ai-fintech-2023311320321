@@ -1,0 +1,8 @@
+{
+  "gpu": "NVIDIA RTX 4090D 24GB",
+  "pytorch": "2.11 + cu130",
+  "unsloth": "2026.8.8",
+  "transformers": "5.5.0",
+  "precision": "BF16",
+  "note": "课程实验实际运行环境记录；重新训练时允许使用兼容环境，但应记录版本差异。"
+}

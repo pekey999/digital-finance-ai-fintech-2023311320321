@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+openai
+tqdm
+pymupdf
+openpyxl
+json-repair
+jupyter

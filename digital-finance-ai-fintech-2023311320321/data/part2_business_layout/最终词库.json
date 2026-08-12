@@ -1,0 +1,1418 @@
+{
+  "categories": [
+    {
+      "category": "核心技术",
+      "count": 86,
+      "keywords": [
+        {
+          "cn": "OCR文字识别",
+          "en": "Optical Character Recognition (OCR)"
+        },
+        {
+          "cn": "Transformer",
+          "en": "Transformer"
+        },
+        {
+          "cn": "主成分分析",
+          "en": "Principal Component Analysis (PCA)"
+        },
+        {
+          "cn": "人工智能",
+          "en": "Artificial Intelligence (AI)"
+        },
+        {
+          "cn": "人工智能",
+          "en": "Artificial Intelligence"
+        },
+        {
+          "cn": "信息抽取",
+          "en": "Information Extraction"
+        },
+        {
+          "cn": "元学习",
+          "en": "Meta Learning"
+        },
+        {
+          "cn": "光学字符识别",
+          "en": "Optical Character Recognition (OCR)"
+        },
+        {
+          "cn": "决策树",
+          "en": "Decision Tree"
+        },
+        {
+          "cn": "半监督学习",
+          "en": "Semi-supervised Learning"
+        },
+        {
+          "cn": "变分自编码器",
+          "en": "Variational Autoencoder"
+        },
+        {
+          "cn": "可解释人工智能",
+          "en": "Explainable AI (XAI)"
+        },
+        {
+          "cn": "合成数据",
+          "en": "Synthetic Data"
+        },
+        {
+          "cn": "命名实体识别",
+          "en": "Named Entity Recognition (NER)"
+        },
+        {
+          "cn": "因果推断",
+          "en": "Causal Inference"
+        },
+        {
+          "cn": "图像识别",
+          "en": "Image Recognition"
+        },
+        {
+          "cn": "图神经网络",
+          "en": "Graph Neural Network (GNN)"
+        },
+        {
+          "cn": "图神经网络",
+          "en": "Graph Neural Network"
+        },
+        {
+          "cn": "在线学习",
+          "en": "Online Learning"
+        },
+        {
+          "cn": "增量学习",
+          "en": "Incremental Learning"
+        },
+        {
+          "cn": "声纹识别",
+          "en": "Voiceprint Recognition"
+        },
+        {
+          "cn": "多模态",
+          "en": "Multimodal"
+        },
+        {
+          "cn": "多模态学习",
+          "en": "Multimodal Learning"
+        },
+        {
+          "cn": "大模型",
+          "en": "Large Language Model (LLM)"
+        },
+        {
+          "cn": "大模型",
+          "en": "Large Language Model"
+        },
+        {
+          "cn": "大语言模型",
+          "en": "Large Language Model (LLM)"
+        },
+        {
+          "cn": "对抗学习",
+          "en": "Adversarial Learning"
+        },
+        {
+          "cn": "对比学习",
+          "en": "Contrastive Learning"
+        },
+        {
+          "cn": "小样本学习",
+          "en": "Few-shot Learning"
+        },
+        {
+          "cn": "少样本学习",
+          "en": "Few-shot Learning"
+        },
+        {
+          "cn": "异常检测",
+          "en": "Anomaly Detection"
+        },
+        {
+          "cn": "强化学习",
+          "en": "Reinforcement Learning (RL)"
+        },
+        {
+          "cn": "强化学习",
+          "en": "Reinforcement Learning"
+        },
+        {
+          "cn": "微调",
+          "en": "Fine-tuning"
+        },
+        {
+          "cn": "思维链",
+          "en": "Chain-of-Thought (CoT)"
+        },
+        {
+          "cn": "情感分析",
+          "en": "Sentiment Analysis"
+        },
+        {
+          "cn": "扩散模型",
+          "en": "Diffusion Model"
+        },
+        {
+          "cn": "推荐系统",
+          "en": "Recommendation System"
+        },
+        {
+          "cn": "提示工程",
+          "en": "Prompt Engineering"
+        },
+        {
+          "cn": "支持向量机",
+          "en": "Support Vector Machine"
+        },
+        {
+          "cn": "支持向量机",
+          "en": "Support Vector Machine (SVM)"
+        },
+        {
+          "cn": "数据增强",
+          "en": "Data Augmentation"
+        },
+        {
+          "cn": "文本分类",
+          "en": "Text Classification"
+        },
+        {
+          "cn": "文本生成",
+          "en": "Text Generation"
+        },
+        {
+          "cn": "时序预测",
+          "en": "Time Series Forecasting"
+        },
+        {
+          "cn": "智能体",
+          "en": "Agent"
+        },
+        {
+          "cn": "机器学习",
+          "en": "Machine Learning"
+        },
+        {
+          "cn": "机器学习",
+          "en": "Machine Learning (ML)"
+        },
+        {
+          "cn": "梯度提升",
+          "en": "Gradient Boosting"
+        },
+        {
+          "cn": "检索增强生成",
+          "en": "Retrieval-Augmented Generation (RAG)"
+        },
+        {
+          "cn": "概率图模型",
+          "en": "Probabilistic Graphical Model"
+        },
+        {
+          "cn": "模型可解释性",
+          "en": "Model Interpretability"
+        },
+        {
+          "cn": "模型鲁棒性",
+          "en": "Model Robustness"
+        },
+        {
+          "cn": "注意力机制",
+          "en": "Attention Mechanism"
+        },
+        {
+          "cn": "深度学习",
+          "en": "Deep Learning (DL)"
+        },
+        {
+          "cn": "深度学习",
+          "en": "Deep Learning"
+        },
+        {
+          "cn": "生成对抗网络",
+          "en": "Generative Adversarial Network"
+        },
+        {
+          "cn": "生成对抗网络",
+          "en": "Generative Adversarial Network (GAN)"
+        },
+        {
+          "cn": "生成式AI",
+          "en": "Generative AI (GenAI)"
+        },
+        {
+          "cn": "生物识别",
+          "en": "Biometrics"
+        },
+        {
+          "cn": "目标检测",
+          "en": "Object Detection"
+        },
+        {
+          "cn": "知识图谱",
+          "en": "Knowledge Graph"
+        },
+        {
+          "cn": "神经网络",
+          "en": "Neural Networks (NN)"
+        },
+        {
+          "cn": "神经网络",
+          "en": "Neural Network"
+        },
+        {
+          "cn": "联邦学习",
+          "en": "Federated Learning"
+        },
+        {
+          "cn": "聚类分析",
+          "en": "Cluster Analysis"
+        },
+        {
+          "cn": "自动机器学习",
+          "en": "AutoML"
+        },
+        {
+          "cn": "自然语言处理",
+          "en": "Natural Language Processing (NLP)"
+        },
+        {
+          "cn": "自然语言处理",
+          "en": "Natural Language Processing"
+        },
+        {
+          "cn": "自监督学习",
+          "en": "Self-supervised Learning"
+        },
+        {
+          "cn": "计算机视觉",
+          "en": "Computer Vision"
+        },
+        {
+          "cn": "计算机视觉",
+          "en": "Computer Vision (CV)"
+        },
+        {
+          "cn": "词嵌入",
+          "en": "Word Embedding"
+        },
+        {
+          "cn": "语义分割",
+          "en": "Semantic Segmentation"
+        },
+        {
+          "cn": "语义理解",
+          "en": "Semantic Understanding"
+        },
+        {
+          "cn": "语音识别",
+          "en": "Speech Recognition"
+        },
+        {
+          "cn": "贝叶斯网络",
+          "en": "Bayesian Network"
+        },
+        {
+          "cn": "迁移学习",
+          "en": "Transfer Learning"
+        },
+        {
+          "cn": "逻辑回归",
+          "en": "Logistic Regression"
+        },
+        {
+          "cn": "降维",
+          "en": "Dimensionality Reduction"
+        },
+        {
+          "cn": "随机森林",
+          "en": "Random Forest"
+        },
+        {
+          "cn": "隐马尔可夫模型",
+          "en": "Hidden Markov Model (HMM)"
+        },
+        {
+          "cn": "集成学习",
+          "en": "Ensemble Learning"
+        },
+        {
+          "cn": "零样本学习",
+          "en": "Zero-shot Learning"
+        },
+        {
+          "cn": "预训练",
+          "en": "Pre-training"
+        },
+        {
+          "cn": "预训练模型",
+          "en": "Pre-trained Model"
+        }
+      ]
+    },
+    {
+      "category": "技术工具与基础设施",
+      "count": 82,
+      "keywords": [
+        {
+          "cn": "AI智能体",
+          "en": "AI Agent"
+        },
+        {
+          "cn": "API接口",
+          "en": "Application Programming Interface (API)"
+        },
+        {
+          "cn": "API网关",
+          "en": "API Gateway"
+        },
+        {
+          "cn": "Agent",
+          "en": "Agent"
+        },
+        {
+          "cn": "Airflow",
+          "en": "Apache Airflow"
+        },
+        {
+          "cn": "AutoML工具",
+          "en": "AutoML Tools"
+        },
+        {
+          "cn": "BERT",
+          "en": "BERT"
+        },
+        {
+          "cn": "CI/CD",
+          "en": "CI/CD"
+        },
+        {
+          "cn": "Chroma",
+          "en": "Chroma"
+        },
+        {
+          "cn": "DeepSeek",
+          "en": "DeepSeek"
+        },
+        {
+          "cn": "DevOps",
+          "en": "DevOps"
+        },
+        {
+          "cn": "Docker",
+          "en": "Docker"
+        },
+        {
+          "cn": "ETL",
+          "en": "ETL"
+        },
+        {
+          "cn": "ETL",
+          "en": "ETL (Extract, Transform, Load)"
+        },
+        {
+          "cn": "ETL",
+          "en": "Extract-Transform-Load"
+        },
+        {
+          "cn": "Elasticsearch",
+          "en": "Elasticsearch"
+        },
+        {
+          "cn": "FAISS",
+          "en": "FAISS"
+        },
+        {
+          "cn": "Feature Store",
+          "en": "Feature Store"
+        },
+        {
+          "cn": "Flink",
+          "en": "Apache Flink"
+        },
+        {
+          "cn": "GPT",
+          "en": "GPT"
+        },
+        {
+          "cn": "GPU",
+          "en": "GPU"
+        },
+        {
+          "cn": "GPU加速",
+          "en": "GPU Acceleration"
+        },
+        {
+          "cn": "Hadoop",
+          "en": "Apache Hadoop"
+        },
+        {
+          "cn": "Jupyter Notebook",
+          "en": "Jupyter Notebook"
+        },
+        {
+          "cn": "Kafka",
+          "en": "Apache Kafka"
+        },
+        {
+          "cn": "Kubeflow",
+          "en": "Kubeflow"
+        },
+        {
+          "cn": "Kubernetes",
+          "en": "Kubernetes"
+        },
+        {
+          "cn": "LLMOps",
+          "en": "LLMOps"
+        },
+        {
+          "cn": "LangChain",
+          "en": "LangChain"
+        },
+        {
+          "cn": "LlamaIndex",
+          "en": "LlamaIndex"
+        },
+        {
+          "cn": "MLOps",
+          "en": "MLOps"
+        },
+        {
+          "cn": "MLflow",
+          "en": "MLflow"
+        },
+        {
+          "cn": "Milvus",
+          "en": "Milvus"
+        },
+        {
+          "cn": "Neo4j",
+          "en": "Neo4j"
+        },
+        {
+          "cn": "ONNX",
+          "en": "ONNX"
+        },
+        {
+          "cn": "Pinecone",
+          "en": "Pinecone"
+        },
+        {
+          "cn": "Prompt工程",
+          "en": "Prompt Engineering"
+        },
+        {
+          "cn": "PyTorch",
+          "en": "PyTorch"
+        },
+        {
+          "cn": "RAG",
+          "en": "Retrieval-Augmented Generation"
+        },
+        {
+          "cn": "Redis",
+          "en": "Redis"
+        },
+        {
+          "cn": "Spark",
+          "en": "Apache Spark"
+        },
+        {
+          "cn": "TPU",
+          "en": "TPU"
+        },
+        {
+          "cn": "TPU",
+          "en": "Tensor Processing Unit"
+        },
+        {
+          "cn": "TensorFlow",
+          "en": "TensorFlow"
+        },
+        {
+          "cn": "TensorRT",
+          "en": "TensorRT"
+        },
+        {
+          "cn": "事件驱动架构",
+          "en": "Event-Driven Architecture"
+        },
+        {
+          "cn": "云计算",
+          "en": "Cloud Computing"
+        },
+        {
+          "cn": "内容分发网络",
+          "en": "Content Delivery Network (CDN)"
+        },
+        {
+          "cn": "分布式计算",
+          "en": "Distributed Computing"
+        },
+        {
+          "cn": "分布式训练",
+          "en": "Distributed Training"
+        },
+        {
+          "cn": "同态加密",
+          "en": "Homomorphic Encryption"
+        },
+        {
+          "cn": "向量数据库",
+          "en": "Vector Database"
+        },
+        {
+          "cn": "向量检索",
+          "en": "Vector Search"
+        },
+        {
+          "cn": "图数据库",
+          "en": "Graph Database"
+        },
+        {
+          "cn": "大数据",
+          "en": "Big Data"
+        },
+        {
+          "cn": "大数据平台",
+          "en": "Big Data Platform"
+        },
+        {
+          "cn": "实时流处理",
+          "en": "Real-time Stream Processing"
+        },
+        {
+          "cn": "容器化",
+          "en": "Containerization"
+        },
+        {
+          "cn": "对象存储",
+          "en": "Object Storage"
+        },
+        {
+          "cn": "微服务",
+          "en": "Microservices"
+        },
+        {
+          "cn": "微调",
+          "en": "Fine-tuning"
+        },
+        {
+          "cn": "推理引擎",
+          "en": "Inference Engine"
+        },
+        {
+          "cn": "提示工程",
+          "en": "Prompt Engineering"
+        },
+        {
+          "cn": "数据仓库",
+          "en": "Data Warehouse"
+        },
+        {
+          "cn": "数据挖掘",
+          "en": "Data Mining"
+        },
+        {
+          "cn": "数据标注平台",
+          "en": "Data Annotation Platform"
+        },
+        {
+          "cn": "数据湖",
+          "en": "Data Lake"
+        },
+        {
+          "cn": "数据网格",
+          "en": "Data Mesh"
+        },
+        {
+          "cn": "数据虚拟化",
+          "en": "Data Virtualization"
+        },
+        {
+          "cn": "检索增强生成",
+          "en": "Retrieval-Augmented Generation (RAG)"
+        },
+        {
+          "cn": "模型剪枝",
+          "en": "Model Pruning"
+        },
+        {
+          "cn": "模型压缩",
+          "en": "Model Compression"
+        },
+        {
+          "cn": "模型注册中心",
+          "en": "Model Registry"
+        },
+        {
+          "cn": "模型量化",
+          "en": "Model Quantization"
+        },
+        {
+          "cn": "消息队列",
+          "en": "Message Queue"
+        },
+        {
+          "cn": "特征存储",
+          "en": "Feature Store"
+        },
+        {
+          "cn": "特征工程",
+          "en": "Feature Engineering"
+        },
+        {
+          "cn": "知识蒸馏",
+          "en": "Knowledge Distillation"
+        },
+        {
+          "cn": "边缘计算",
+          "en": "Edge Computing"
+        },
+        {
+          "cn": "量化",
+          "en": "Quantization"
+        },
+        {
+          "cn": "隐私计算",
+          "en": "Privacy Computing"
+        },
+        {
+          "cn": "预训练",
+          "en": "Pre-training"
+        }
+      ]
+    },
+    {
+      "category": "金融应用场景",
+      "count": 97,
+      "keywords": [
+        {
+          "cn": "ESG投资",
+          "en": "ESG Investing"
+        },
+        {
+          "cn": "KYC认证",
+          "en": "Know Your Customer (KYC)"
+        },
+        {
+          "cn": "P2P借贷",
+          "en": "Peer-to-Peer Lending"
+        },
+        {
+          "cn": "了解你的客户",
+          "en": "Know Your Customer (KYC)"
+        },
+        {
+          "cn": "众筹",
+          "en": "Crowdfunding"
+        },
+        {
+          "cn": "供应链金融",
+          "en": "Supply Chain Finance"
+        },
+        {
+          "cn": "保险科技",
+          "en": "InsurTech"
+        },
+        {
+          "cn": "保险精算",
+          "en": "Actuarial Science"
+        },
+        {
+          "cn": "信用修复",
+          "en": "Credit Repair"
+        },
+        {
+          "cn": "信用评分",
+          "en": "Credit Scoring"
+        },
+        {
+          "cn": "信贷管理系统",
+          "en": "Credit Management System"
+        },
+        {
+          "cn": "健康险智能定价",
+          "en": "Health Insurance Dynamic Pricing"
+        },
+        {
+          "cn": "先买后付",
+          "en": "Buy Now Pay Later (BNPL)"
+        },
+        {
+          "cn": "养老金管理",
+          "en": "Pension Management"
+        },
+        {
+          "cn": "农业保险指数",
+          "en": "Index-based Agricultural Insurance"
+        },
+        {
+          "cn": "区块链",
+          "en": "Blockchain"
+        },
+        {
+          "cn": "区块链支付",
+          "en": "Blockchain Payment"
+        },
+        {
+          "cn": "医疗险直赔",
+          "en": "Direct Medical Claim Settlement"
+        },
+        {
+          "cn": "压力测试",
+          "en": "Stress Testing"
+        },
+        {
+          "cn": "反欺诈",
+          "en": "Anti-Fraud"
+        },
+        {
+          "cn": "反欺诈",
+          "en": "Anti-fraud"
+        },
+        {
+          "cn": "反洗钱",
+          "en": "Anti-Money Laundering (AML)"
+        },
+        {
+          "cn": "合同智能审核",
+          "en": "Smart Contract Review"
+        },
+        {
+          "cn": "合规审查",
+          "en": "Compliance Review"
+        },
+        {
+          "cn": "央行数字货币",
+          "en": "Central Bank Digital Currency"
+        },
+        {
+          "cn": "客户画像",
+          "en": "Customer Profiling"
+        },
+        {
+          "cn": "小微企业信贷",
+          "en": "SME Lending"
+        },
+        {
+          "cn": "嵌入式金融",
+          "en": "Embedded Finance"
+        },
+        {
+          "cn": "市场情绪分析",
+          "en": "Market Sentiment Analysis"
+        },
+        {
+          "cn": "市场预测",
+          "en": "Market Prediction"
+        },
+        {
+          "cn": "开放银行",
+          "en": "Open Banking"
+        },
+        {
+          "cn": "情绪分析",
+          "en": "Sentiment Analysis"
+        },
+        {
+          "cn": "房地产众筹",
+          "en": "Real Estate Crowdfunding"
+        },
+        {
+          "cn": "投资组合优化",
+          "en": "Portfolio Optimization"
+        },
+        {
+          "cn": "授信决策",
+          "en": "Credit Decision"
+        },
+        {
+          "cn": "支付清算",
+          "en": "Payment Clearing"
+        },
+        {
+          "cn": "支付风控",
+          "en": "Payment Risk Control"
+        },
+        {
+          "cn": "数字人民币",
+          "en": "e-CNY"
+        },
+        {
+          "cn": "数字人民币",
+          "en": "e-CNY / Digital Yuan"
+        },
+        {
+          "cn": "数字人民币",
+          "en": "Digital RMB / e-CNY"
+        },
+        {
+          "cn": "数字货币",
+          "en": "Digital Currency"
+        },
+        {
+          "cn": "数字身份",
+          "en": "Digital Identity"
+        },
+        {
+          "cn": "数字银行",
+          "en": "Digital Banking"
+        },
+        {
+          "cn": "新闻舆情分析",
+          "en": "News Sentiment Analysis"
+        },
+        {
+          "cn": "普惠金融",
+          "en": "Inclusive Finance"
+        },
+        {
+          "cn": "智能信贷",
+          "en": "Intelligent Credit"
+        },
+        {
+          "cn": "智能信贷",
+          "en": "Intelligent Lending"
+        },
+        {
+          "cn": "智能催收",
+          "en": "Intelligent Collection"
+        },
+        {
+          "cn": "智能合约",
+          "en": "Smart Contract"
+        },
+        {
+          "cn": "智能合规",
+          "en": "Intelligent Compliance"
+        },
+        {
+          "cn": "智能定价",
+          "en": "Intelligent Pricing"
+        },
+        {
+          "cn": "智能审计",
+          "en": "Intelligent Auditing"
+        },
+        {
+          "cn": "智能客服",
+          "en": "Intelligent Customer Service"
+        },
+        {
+          "cn": "智能投研",
+          "en": "Intelligent Investment Research"
+        },
+        {
+          "cn": "智能投顾",
+          "en": "Robo-advisor"
+        },
+        {
+          "cn": "智能投顾",
+          "en": "Robo-Advisor"
+        },
+        {
+          "cn": "智能投顾",
+          "en": "Robo-Advisory"
+        },
+        {
+          "cn": "智能核保",
+          "en": "Intelligent Underwriting"
+        },
+        {
+          "cn": "智能理赔",
+          "en": "Intelligent Claims"
+        },
+        {
+          "cn": "智能研报",
+          "en": "Intelligent Research Report"
+        },
+        {
+          "cn": "智能营销",
+          "en": "Intelligent Marketing"
+        },
+        {
+          "cn": "智能风控",
+          "en": "Intelligent Risk Control"
+        },
+        {
+          "cn": "核心银行系统",
+          "en": "Core Banking System"
+        },
+        {
+          "cn": "汽车金融",
+          "en": "Auto Finance"
+        },
+        {
+          "cn": "消费金融",
+          "en": "Consumer Finance"
+        },
+        {
+          "cn": "理赔反欺诈",
+          "en": "Claims Fraud Detection"
+        },
+        {
+          "cn": "理赔自动化",
+          "en": "Claims Automation"
+        },
+        {
+          "cn": "生物识别支付",
+          "en": "Biometric Payment"
+        },
+        {
+          "cn": "监管科技",
+          "en": "RegTech"
+        },
+        {
+          "cn": "监管科技",
+          "en": "RegTech (Regulatory Technology)"
+        },
+        {
+          "cn": "票据识别",
+          "en": "Invoice Recognition"
+        },
+        {
+          "cn": "移动支付",
+          "en": "Mobile Payment"
+        },
+        {
+          "cn": "第三方支付",
+          "en": "Third-party Payment"
+        },
+        {
+          "cn": "算法交易",
+          "en": "Algorithmic Trading"
+        },
+        {
+          "cn": "精准推荐",
+          "en": "Precision Recommendation"
+        },
+        {
+          "cn": "精准营销",
+          "en": "Precision Marketing"
+        },
+        {
+          "cn": "精算定价",
+          "en": "Actuarial Pricing"
+        },
+        {
+          "cn": "绿色金融",
+          "en": "Green Finance"
+        },
+        {
+          "cn": "自动化流程",
+          "en": "Robotic Process Automation (RPA)"
+        },
+        {
+          "cn": "舆情分析",
+          "en": "Public Opinion Analysis"
+        },
+        {
+          "cn": "视频银行",
+          "en": "Video Banking"
+        },
+        {
+          "cn": "语音机器人",
+          "en": "Voice Bot"
+        },
+        {
+          "cn": "财务报表分析",
+          "en": "Financial Statement Analysis"
+        },
+        {
+          "cn": "财富管理",
+          "en": "Wealth Management"
+        },
+        {
+          "cn": "财报分析",
+          "en": "Financial Report Analysis"
+        },
+        {
+          "cn": "贷后管理",
+          "en": "Post-loan Management"
+        },
+        {
+          "cn": "资产定价",
+          "en": "Asset Pricing"
+        },
+        {
+          "cn": "资产管理系统",
+          "en": "Asset Management System"
+        },
+        {
+          "cn": "资产负债管理",
+          "en": "Asset-Liability Management"
+        },
+        {
+          "cn": "资产配置",
+          "en": "Asset Allocation"
+        },
+        {
+          "cn": "资本计量",
+          "en": "Capital Calculation"
+        },
+        {
+          "cn": "跨境支付",
+          "en": "Cross-border Payment"
+        },
+        {
+          "cn": "远程开户",
+          "en": "Remote Account Opening"
+        },
+        {
+          "cn": "量化交易",
+          "en": "Quantitative Trading"
+        },
+        {
+          "cn": "风险管理",
+          "en": "Risk Management"
+        },
+        {
+          "cn": "高频交易",
+          "en": "High-Frequency Trading (HFT)"
+        },
+        {
+          "cn": "高频交易",
+          "en": "High-frequency Trading"
+        }
+      ]
+    },
+    {
+      "category": "安全与合规",
+      "count": 82,
+      "keywords": [
+        {
+          "cn": "DDoS防护",
+          "en": "DDoS Protection"
+        },
+        {
+          "cn": "KYC",
+          "en": "Know Your Customer"
+        },
+        {
+          "cn": "Web应用防火墙",
+          "en": "Web Application Firewall (WAF)"
+        },
+        {
+          "cn": "个人信息保护法",
+          "en": "Personal Information Protection Law (PIPL)"
+        },
+        {
+          "cn": "云安全",
+          "en": "Cloud Security"
+        },
+        {
+          "cn": "交易监控",
+          "en": "Transaction Monitoring"
+        },
+        {
+          "cn": "人脸识别",
+          "en": "Face Recognition"
+        },
+        {
+          "cn": "代码安全",
+          "en": "Code Security"
+        },
+        {
+          "cn": "信任根",
+          "en": "Root of Trust"
+        },
+        {
+          "cn": "信息安全",
+          "en": "Information Security"
+        },
+        {
+          "cn": "假名化",
+          "en": "Pseudonymization"
+        },
+        {
+          "cn": "入侵检测",
+          "en": "Intrusion Detection System (IDS)"
+        },
+        {
+          "cn": "入侵检测",
+          "en": "Intrusion Detection"
+        },
+        {
+          "cn": "制裁名单筛查",
+          "en": "Sanctions Screening"
+        },
+        {
+          "cn": "加密传输",
+          "en": "Encrypted Transmission"
+        },
+        {
+          "cn": "加密密钥生命周期管理",
+          "en": "Encryption Key Lifecycle Management"
+        },
+        {
+          "cn": "区块链安全",
+          "en": "Blockchain Security"
+        },
+        {
+          "cn": "去标识化",
+          "en": "De-identification"
+        },
+        {
+          "cn": "反恶意软件",
+          "en": "Anti-Malware"
+        },
+        {
+          "cn": "反洗钱",
+          "en": "Anti-Money Laundering"
+        },
+        {
+          "cn": "反洗钱名单筛查",
+          "en": "AML Sanctions Screening"
+        },
+        {
+          "cn": "反钓鱼",
+          "en": "Anti-Phishing"
+        },
+        {
+          "cn": "可信执行环境",
+          "en": "Trusted Execution Environment (TEE)"
+        },
+        {
+          "cn": "可信执行环境",
+          "en": "Trusted Execution Environment"
+        },
+        {
+          "cn": "合规科技",
+          "en": "Compliance Technology"
+        },
+        {
+          "cn": "合规科技",
+          "en": "RegTech"
+        },
+        {
+          "cn": "合规自动化",
+          "en": "Compliance Automation"
+        },
+        {
+          "cn": "同态加密",
+          "en": "Homomorphic Encryption"
+        },
+        {
+          "cn": "声纹识别",
+          "en": "Voiceprint Recognition"
+        },
+        {
+          "cn": "多因素认证",
+          "en": "Multi-factor Authentication"
+        },
+        {
+          "cn": "多方安全计算",
+          "en": "Secure Multi-Party Computation (SMPC)"
+        },
+        {
+          "cn": "安全信息与事件管理",
+          "en": "Security Information and Event Management (SIEM)"
+        },
+        {
+          "cn": "安全多方计算",
+          "en": "Secure Multi-party Computation"
+        },
+        {
+          "cn": "安全审计",
+          "en": "Security Audit"
+        },
+        {
+          "cn": "安全态势感知",
+          "en": "Security Situation Awareness"
+        },
+        {
+          "cn": "安全沙箱",
+          "en": "Secure Sandbox"
+        },
+        {
+          "cn": "安全编排自动化与响应",
+          "en": "Security Orchestration, Automation and Response (SOAR)"
+        },
+        {
+          "cn": "安全运营",
+          "en": "Security Operations (SecOps)"
+        },
+        {
+          "cn": "密码学",
+          "en": "Cryptography"
+        },
+        {
+          "cn": "密钥管理",
+          "en": "Key Management"
+        },
+        {
+          "cn": "差分隐私",
+          "en": "Differential Privacy"
+        },
+        {
+          "cn": "应用安全",
+          "en": "Application Security"
+        },
+        {
+          "cn": "异常检测",
+          "en": "Anomaly Detection"
+        },
+        {
+          "cn": "数字水印",
+          "en": "Digital Watermarking"
+        },
+        {
+          "cn": "数字签名",
+          "en": "Digital Signature"
+        },
+        {
+          "cn": "数字身份",
+          "en": "Digital Identity"
+        },
+        {
+          "cn": "数据主体权利",
+          "en": "Data Subject Rights"
+        },
+        {
+          "cn": "数据分级分类",
+          "en": "Data Classification"
+        },
+        {
+          "cn": "数据安全",
+          "en": "Data Security"
+        },
+        {
+          "cn": "数据库审计",
+          "en": "Database Audit"
+        },
+        {
+          "cn": "数据脱敏",
+          "en": "Data Masking"
+        },
+        {
+          "cn": "数据防泄漏",
+          "en": "Data Loss Prevention (DLP)"
+        },
+        {
+          "cn": "智能合约审计",
+          "en": "Smart Contract Audit"
+        },
+        {
+          "cn": "活体检测",
+          "en": "Liveness Detection"
+        },
+        {
+          "cn": "渗透测试",
+          "en": "Penetration Testing"
+        },
+        {
+          "cn": "漏洞扫描",
+          "en": "Vulnerability Scanning"
+        },
+        {
+          "cn": "生物特征识别",
+          "en": "Biometric Identification"
+        },
+        {
+          "cn": "生物识别",
+          "en": "Biometrics"
+        },
+        {
+          "cn": "用户行为分析",
+          "en": "User Behavior Analytics (UBA)"
+        },
+        {
+          "cn": "硬件安全模块",
+          "en": "Hardware Security Module (HSM)"
+        },
+        {
+          "cn": "终端安全",
+          "en": "Endpoint Security"
+        },
+        {
+          "cn": "网络安全",
+          "en": "Network Security"
+        },
+        {
+          "cn": "网络安全",
+          "en": "Cybersecurity"
+        },
+        {
+          "cn": "联邦学习",
+          "en": "Federated Learning"
+        },
+        {
+          "cn": "联邦学习（安全）",
+          "en": "Federated Learning (Security)"
+        },
+        {
+          "cn": "行为分析",
+          "en": "Behavioral Analysis"
+        },
+        {
+          "cn": "访问控制",
+          "en": "Access Control"
+        },
+        {
+          "cn": "证书管理",
+          "en": "Certificate Management"
+        },
+        {
+          "cn": "跨境数据传输",
+          "en": "Cross-border Data Transfer"
+        },
+        {
+          "cn": "身份认证",
+          "en": "Identity Authentication"
+        },
+        {
+          "cn": "软件供应链安全",
+          "en": "Software Supply Chain Security"
+        },
+        {
+          "cn": "通用数据保护条例",
+          "en": "GDPR"
+        },
+        {
+          "cn": "防火墙",
+          "en": "Firewall"
+        },
+        {
+          "cn": "隐私保护",
+          "en": "Privacy Protection"
+        },
+        {
+          "cn": "隐私影响评估",
+          "en": "Privacy Impact Assessment (PIA)"
+        },
+        {
+          "cn": "隐私计算",
+          "en": "Privacy-Preserving Computation"
+        },
+        {
+          "cn": "隐私计算",
+          "en": "Privacy-preserving Computation"
+        },
+        {
+          "cn": "零信任",
+          "en": "Zero Trust"
+        },
+        {
+          "cn": "零信任架构",
+          "en": "Zero Trust Architecture"
+        },
+        {
+          "cn": "零知识证明",
+          "en": "Zero-knowledge Proof"
+        },
+        {
+          "cn": "零知识证明",
+          "en": "Zero-Knowledge Proof"
+        },
+        {
+          "cn": "风险引擎",
+          "en": "Risk Engine"
+        }
+      ]
+    }
+  ],
+  "total_count": 347,
+  "metadata": "通过三次独立生成并合并去重，最终得到稳定词库。"
+}

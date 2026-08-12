@@ -1,0 +1,15 @@
+# QLoRA实验建议在AutoDL/Jupyter GPU环境中安装。
+# 实验记录：Unsloth 2026.8.8；Transformers 5.5.0；PyTorch 2.11 + CUDA 13.0镜像。
+# PyTorch/CUDA建议使用AutoDL镜像预装版本，不在此文件强制覆盖。
+numpy
+pandas
+matplotlib
+openpyxl
+datasets
+trl
+accelerate
+bitsandbytes
+peft
+unsloth==2026.8.8
+transformers==5.5.0
+jupyter
